@@ -60,3 +60,7 @@ Another Claude session may be building in this repo at the same time. `git pull 
 For this plugin only, use workspace-local `bbm-client.json`, with relative paths resolved from the config directory, or explicit `BBM_CLIENT_CONFIG`. Never read the legacy global agent pointer as a fallback. Config keys and meanings are documented in `plugins/bbm-client/skills/workspace-setup/references/config.md`. Shared starter assets must remain generic. Client-specific context belongs only in the client's private repository.
 
 Run its complete unittest suite with `python3 -m unittest discover -s plugins/bbm-client/tests -v`, validate both catalogs and manifests, and run an isolated synthetic capture/ingest/recall test. Keep standalone pack export in sync with the plugin; no separate fork of skill sources.
+
+## Video plugin
+
+`plugins/bbm-video/` is a separate, opt-in plugin holding `shorts-studio`, a vendored MIT package (see its SOURCE.md). It is **Mac only** and is the one exception to the stdlib-only and cross-platform rules: it needs ffmpeg, Node 22, a Python venv in `~/.shorts-studio/`, Whisper and Apple Command Line Tools, all installed only with the owner's yes. No compiled binaries in the repo; doctor.sh and gate/check.py build them from the .swift sources. Owner setup steps live in its README.md. Keep it out of bbm-client.

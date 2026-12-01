@@ -2,6 +2,8 @@
 
 **Using Claude Code or Codex directly?** Install the separate [BBM Client plugin](plugins/bbm-client/README.md) for a portable vault starter and knowledge skills. The existing BBM Agents plugin remains unchanged.
 
+**Making Shorts on a Mac?** Install the separate [BBM Video plugin](plugins/bbm-video/README.md) (Shorts Studio). It has its own setup guide.
+
 Prebuilt [Buzz](https://github.com/block/buzz) agents and the skills they run, from Brand Building Machine.
 One plugin, installed once, used by both **Claude Code** and **OpenAI Codex** agents. Updates arrive on their own.
 

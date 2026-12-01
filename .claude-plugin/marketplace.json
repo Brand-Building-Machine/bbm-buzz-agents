@@ -20,6 +20,13 @@
       "version": "0.3.0",
       "source": "./plugins/bbm-client",
       "category": "productivity"
+    },
+    {
+      "name": "bbm-video",
+      "description": "Shorts Studio: turn a raw talking-head recording into a finished, captioned 9:16 Short. Mac only, opt-in, installs need your yes.",
+      "version": "0.1.0",
+      "source": "./plugins/bbm-video",
+      "category": "productivity"
     }
   ]
 }
