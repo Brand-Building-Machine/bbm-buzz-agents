@@ -1,0 +1,8 @@
+{
+  "name": "bbm-video",
+  "version": "0.1.0",
+  "description": "Shorts Studio: turn a raw talking-head recording into a finished, captioned 9:16 Short. Mac only, opt-in.",
+  "author": {
+    "name": "Brand Building Machine"
+  }
+}

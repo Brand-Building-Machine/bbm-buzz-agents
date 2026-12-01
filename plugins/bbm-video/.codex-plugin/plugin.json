@@ -1,0 +1,18 @@
+{
+  "name": "bbm-video",
+  "version": "0.1.0",
+  "description": "Shorts Studio: turn a raw talking-head recording into a finished, captioned 9:16 Short. Mac only, opt-in.",
+  "author": {
+    "name": "Brand Building Machine"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "BBM Video",
+    "shortDescription": "Edit talking-head recordings into Shorts",
+    "longDescription": "Shorts Studio finds Shorts in a long recording, cuts retakes and silences, adds captions and graphics in your style, and checks the result before export. Mac only.",
+    "developerName": "Brand Building Machine",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Edit my short."
+  }
+}
